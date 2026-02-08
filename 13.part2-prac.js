@@ -47,50 +47,50 @@
 // // console.log(smallestName);
 
 
-// // Task-3:
-// // Your task is to calculate the total budget required to buy electronics:
+Task-3:
+Your task is to calculate the total budget required to buy electronics:
 
-// //     laptop = 35000 tk
-// //     tablet = 15000 tk
-// //     mobile = 20000 tk
-// // Write a JavaScript function named calculateElectronicsBudget that takes in the number of laptop, tablets, and mobile and returns the total money required.
-
-
-// function calculateElectronicsBudget(quantity1, quantity2, quantity3){
-//     const laptop = 35000;
-//     const tablet = 15000;
-//     const mobile = 20000;
-
-//     const laptopTotalPrice = quantity1 * laptop;
-//     const tabletTotalPrice = quantity2 * tablet;
-//     const mobileTotalPrice = quantity3 * mobile;
-
-//     const totalBudget = laptopTotalPrice + tabletTotalPrice + mobileTotalPrice;
-
-//     return totalBudget;
-// }
+    laptop = 35000 tk
+    tablet = 15000 tk
+    mobile = 20000 tk
+Write a JavaScript function named calculateElectronicsBudget that takes in the number of laptop, tablets, and mobile and returns the total money required.
 
 
-// const totalBudget = calculateElectronicsBudget(1, 1 ,1);
-// console.log(totalBudget);
+function calculateElectronicsBudget(quantity1, quantity2, quantity3){
+    const laptop = 35000;
+    const tablet = 15000;
+    const mobile = 20000;
+
+    const laptopTotalPrice = quantity1 * laptop;
+    const tabletTotalPrice = quantity2 * tablet;
+    const mobileTotalPrice = quantity3 * mobile;
+
+    const totalBudget = laptopTotalPrice + tabletTotalPrice + mobileTotalPrice;
+
+    return totalBudget;
+}
 
 
-// just total;
-// goes wrong
-
-// function calculateElectronicsBudget(totalBudget){
-//     const laptop = 35000;
-//     const tablet = 15000;
-//     const mobile = 20000;
-
-//     const totalBudget = laptop + tablet + mobile;
-
-//     return totalBudget;
-// }
+const totalBudget = calculateElectronicsBudget(1, 1 ,1);
+console.log(totalBudget);
 
 
-// const totalBudget = calculateElectronicsBudget(totalBudget);
-// console.log(totalBudget);
+just total;
+goes wrong
+
+function calculateElectronicsBudget(totalBudget){
+    const laptop = 35000;
+    const tablet = 15000;
+    const mobile = 20000;
+
+    const totalBudget = laptop + tablet + mobile;
+
+    return totalBudget;
+}
+
+
+const totalBudget = calculateElectronicsBudget(totalBudget);
+console.log(totalBudget);
 
 
 
